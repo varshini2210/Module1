@@ -12,27 +12,26 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```python
 num = int(input("Enter an integer: "))
 
 
 if num % 2 == 0:
 
-
     print(f"{num} is even.")
 
-    
 else:
 
-
     print(f"{num} is odd.")
-
+```
 
 ## Output
-Enter an integer: 7
-
+```text
+Enter an integer:
 
 7 is odd.
+```
 
 ## Result
-Succesfully wrote a Python program to check whether the given number is odd or even using if...else statements.
+Succesfully wrote a Python program to check whether the given number is **odd** or **even** using if...else statements.
 
